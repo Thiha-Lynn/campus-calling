@@ -1,0 +1,23 @@
+{
+  "name": "Campus Calling — MSA-MFU Self-guided Tour",
+  "short_name": "MSA-MFU World",
+  "description": "Explore MFU, complete quests and save your passport on this device.",
+  "start_url": "/campus-calling/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1020",
+  "theme_color": "#7f1d1d",
+  "icons": [
+    {
+      "src": "/campus-calling/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/campus-calling/assets/msa/emblem.png",
+      "sizes": "308x310",
+      "type": "image/png"
+    }
+  ],
+  "scope": "/campus-calling/"
+}
